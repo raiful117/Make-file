@@ -1,2 +1,2 @@
-# Make-file
-Mm
+# totur
+zip file unzip kore zip file er sob file unzip koro tarpor sob run koro korle website make hobe tar por website update kore emon korba Ei 2 ta file guild.py and bcf_genarator.py file website a add korba eksate kore website a add koro emon korba clan id dela account add korte hobe na auto account genarate korbe kore guild a auto join korabe and glory hobe match khele  sob auto ok ekta clan a 4 ta account patabe and ei 4 ta account eksate squad kore eksate match khelbe auto ok and all working real and match and squad oigulo zip file er modde ob ase ok
